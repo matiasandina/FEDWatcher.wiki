@@ -1,4 +1,9 @@
-## Installation
+1. Install OS {#install-os}
+1. Edit config {#edit-config}
+1. Install Fedwatcher {#install-fedwatcher}
+1. Hardware Pinout {#hardware-pinout}
+
+## Install OS
 
 To set up the Raspberry Pi, begin with flashing a standard image of Raspbian to an SD card. The project was coded and tested using Raspbian Lite with a Gnome Desktop and Raspbian Lite Buster, but any version of Raspbian should work.
 
@@ -37,9 +42,27 @@ dtoverlay=uart5
 
 > The first two line disables the GPIO 0 and 1 functionality to be used for uart2. If you would like to use a hat or a POE fan with the Pi at the same time, remove the first three lines.
 
-Now, you will be able to clone the Fedwatch github repository into your project and use the functions within it to run your own programs.
+Now, you will be able to install or clone the Fedwatch github repository into your project and use the functions within it to run your own programs.
 
-## Pinout
+## Install Fedwatcher
+
+### Pip install
+
+To install the latest pip version do.
+
+```
+pip3 install fedwatcher
+```
+
+### Clone repo
+
+If you want the latest Github version, you can clone the repo
+
+```
+git clone https://github.com/RedSweatshirt/FEDWatcher.git
+```
+
+## Hardware Pinout
 
 To connect the FED3 devices to the Raspberry Pi, you will need a cable that takes the BNC female from the FED3 (old version) or a 3.5 mm male jack to fit the 3.5 mm female jack (new version) and ends to interface with the Raspberry Pi (see below). 
 
