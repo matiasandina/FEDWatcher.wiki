@@ -1,7 +1,7 @@
-1. Install OS {#install-os}
-1. Edit config {#edit-config}
-1. Install Fedwatcher {#install-fedwatcher}
-1. Hardware Pinout {#hardware-pinout}
+1. [Install OS](#install-os)
+1. [Edit config](#edit-config)
+1. [Install Fedwatcher](#install-fedwatcher)
+1. [Hardware Pinout](#hardware-pinout)
 
 ## Install OS
 
