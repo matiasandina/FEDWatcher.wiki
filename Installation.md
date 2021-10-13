@@ -46,14 +46,6 @@ Now, you will be able to install or clone the Fedwatch github repository into yo
 
 ## Install Fedwatcher
 
-### Pip install
-
-To install the latest pip version do.
-
-```
-pip3 install fedwatcher
-```
-
 ### Clone repo
 
 If you want the latest Github version, you can clone the repo
