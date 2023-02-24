@@ -21,21 +21,21 @@ sudo raspi-config
 
 Use the arrow keys on your keyboard to navigate to "Interfacing Options" and press Enter.
 
-![Interfacing Options](https://github.com/matiasandina/FEDWatcher/blob/main/docs/img/uart_config_00.png)
+![Interfacing Options](https://raw.githubusercontent.com/matiasandina/FEDWatcher/main/docs/img/uart_config_01.png)
 
 ### Step 3: Enable Serial
 
 In the "Interfacing Options" menu, navigate to "Serial" and press Enter.
 
-![Serial](https://github.com/matiasandina/FEDWatcher/blob/main/docs/img/uart_config_01.png)
+![Serial](https://github.com/matiasandina/FEDWatcher/blob/main/docs/img/uart_config_02.png)
 
 You will be asked whether you want a login shell to be accessible over serial. Select "No" and press Enter.
 
-![Login Shell](https://github.com/matiasandina/FEDWatcher/blob/main/docs/img/uart_config_02.png)
+![Login Shell](https://github.com/matiasandina/FEDWatcher/blob/main/docs/img/uart_config_03.png)
 
 You will then be asked whether you want the serial port hardware to be enabled. Select "Yes" and press Enter.
 
-![Serial Port Hardware](https://github.com/matiasandina/FEDWatcher/blob/main/docs/img/uart_config_03.png)
+![Serial Port Hardware](https://github.com/matiasandina/FEDWatcher/blob/main/docs/img/uart_config_04.png)
 
 ### Step 4: Exit raspi-config and Reboot
 
