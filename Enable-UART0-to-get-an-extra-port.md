@@ -21,35 +21,31 @@ sudo raspi-config
 
 Use the arrow keys on your keyboard to navigate to "Interfacing Options" and press Enter.
 
-![Interfacing Options](https://raw.githubusercontent.com/matiasandina/FEDWatcher/main/docs/img/uart_config_01.png)
+
+![Interfacing Options](https://github.com/matiasandina/FEDWatcher/blob/main/docs/img/uart0_config_01.png)
 
 ### Step 3: Enable Serial
 
 In the "Interfacing Options" menu, navigate to "Serial" and press Enter.
 
-![Serial](https://github.com/matiasandina/FEDWatcher/blob/main/docs/img/uart_config_02.png)
+![Serial](https://github.com/matiasandina/FEDWatcher/blob/main/docs/img/uart0_config_02.png)
 
 You will be asked whether you want a login shell to be accessible over serial. Select "No" and press Enter.
 
-![Login Shell](https://github.com/matiasandina/FEDWatcher/blob/main/docs/img/uart_config_03.png)
+![Login Shell](https://github.com/matiasandina/FEDWatcher/blob/main/docs/img/uart0_config_03.png)
 
 You will then be asked whether you want the serial port hardware to be enabled. Select "Yes" and press Enter.
 
-![Serial Port Hardware](https://github.com/matiasandina/FEDWatcher/blob/main/docs/img/uart_config_04.png)
+![Serial Port Hardware](https://github.com/matiasandina/FEDWatcher/blob/main/docs/img/uart0_config_04.png)
 
 ### Step 4: Exit raspi-config and Reboot
 
 Use the arrow keys to navigate to "Finish" and press Enter. You will be prompted to reboot your Raspberry Pi for the changes to take effect. Select "Yes" and press Enter.
 
-![Finish and Reboot](uart_config_04.png)
+### Step 5: Connect your FED3 to UART0
 
-### Step 5: Connect your USB to serial cable
-
-Connect the USB to serial cable to your Raspberry Pi. The cable should have three wires: RX (receive), TX (transmit), and GND (ground). Connect the RX wire to GPIO pin 10 on the Raspberry Pi, the TX wire to GPIO pin 8, and the GND wire to any GND pin.
+Connect the USB to serial cable to your Raspberry Pi. The cable should have two wires: RX (receive) and GND (ground). Connect the RX wire to GPIO pin 10 on the Raspberry Pi, and the GND wire to any GND pin.
 
 ### Step 6: Test the Serial Connection
 
-Open a terminal program on your computer and connect to your Raspberry Pi using the serial port. The settings should be 115200 baud, 8 bits, no parity, and 1 stop bit.
-
-You can now use the serial connection to communicate with other devices.
-
+You can run fedwatcher normally to test! 
